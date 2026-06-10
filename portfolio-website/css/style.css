@@ -1,0 +1,163 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f8fafc;
+  color:#0f172a;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 10%;
+  background:#2563eb;
+}
+
+.logo{
+  color:white;
+  font-size:24px;
+  font-weight:bold;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+#themeBtn{
+  border:none;
+  background:white;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.profile{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #2563eb;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:48px;
+  color:#2563eb;
+}
+
+.hero p{
+  margin:15px 0;
+  font-size:20px;
+}
+
+#typing{
+  min-height:40px;
+  color:#06b6d4;
+  margin-bottom:25px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.buttons a{
+  background:#2563eb;
+  color:white;
+  text-decoration:none;
+  padding:12px 20px;
+  border-radius:8px;
+}
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:50px;
+  flex-wrap:wrap;
+}
+
+.stat-card{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  width:200px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.stat-card h2{
+  color:#2563eb;
+  font-size:40px;
+}
+
+footer{
+  text-align:center;
+  background:#0f172a;
+  color:white;
+  padding:25px;
+  margin-top:50px;
+}
+
+.dark{
+  background:#0f172a;
+  color:white;
+}
+
+.dark .stat-card{
+  background:#1e293b;
+  color:white;
+}
+
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  nav ul{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero h1{
+    font-size:36px;
+  }
+
+}
+.project-card:hover,
+.about-card:hover,
+.card:hover,
+.contact-form:hover,
+.contact-info:hover,
+.stat-card:hover{
+
+  transform:
+  translateY(-8px);
+
+  box-shadow:
+  0 15px 30px rgba(
+    0,0,0,0.15
+  );
+
+}

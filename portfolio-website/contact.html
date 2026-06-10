@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>Contact Me</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f4f7fc;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+
+  background:#2563eb;
+  padding:20px;
+}
+
+nav ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.container{
+
+  max-width:1000px;
+
+  margin:auto;
+
+  padding:50px 20px;
+
+}
+
+h1{
+
+  text-align:center;
+
+  color:#2563eb;
+
+  margin-bottom:40px;
+
+}
+
+.contact-wrapper{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(350px,1fr));
+
+  gap:30px;
+
+}
+
+.contact-info{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:15px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.contact-info h2{
+
+  color:#2563eb;
+
+  margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+  margin-bottom:15px;
+
+}
+
+.contact-form{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:15px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+  width:100%;
+
+  padding:12px;
+
+  margin-bottom:15px;
+
+  border:1px solid #ccc;
+
+  border-radius:8px;
+
+}
+
+.contact-form button{
+
+  width:100%;
+
+  padding:12px;
+
+  background:#2563eb;
+
+  color:white;
+
+  border:none;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+}
+
+.contact-form button:hover{
+
+  background:#1d4ed8;
+
+}
+
+.social-links{
+
+  margin-top:20px;
+
+}
+
+.social-links a{
+
+  display:inline-block;
+
+  margin-right:15px;
+
+  text-decoration:none;
+
+  color:#2563eb;
+
+  font-weight:bold;
+
+}
+#themeBtn{
+  position:absolute;
+  right:30px;
+
+  border:none;
+  background:white;
+  padding:10px 15px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.dark{
+  background:#0f172a;
+  color:white;
+}
+
+.dark .about-card,
+.dark .project-card,
+.dark .card,
+.dark .contact-form,
+.dark .contact-info,
+.dark .stat-card{
+
+  background:#1e293b;
+  color:white;
+
+}
+
+.dark nav{
+  background:#1e40af;
+}
+
+.dark footer{
+  background:#020617;
+}
+
+.dark input,
+.dark textarea{
+  background:#334155;
+  color:white;
+  border:1px solid #475569;
+}
+
+footer{
+
+  text-align:center;
+
+  background:#0f172a;
+
+  color:white;
+
+  padding:25px;
+
+  margin-top:50px;
+
+}
+
+@media(max-width:768px){
+
+nav ul{
+
+  flex-direction:column;
+
+  align-items:center;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="skills.html">Skills</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+<button id="themeBtn">🌙</button>
+
+</nav>
+
+<div class="container">
+
+<h1>
+Contact Me
+</h1>
+
+<div class="contact-wrapper">
+
+<div class="contact-info">
+
+<h2>
+Get In Touch
+</h2>
+
+<p>
+📧 Email:
+abishekshekar321@gmail.com
+</p>
+
+<p>
+📱 Phone:
++91 98948 73678
+</p>
+
+<p>
+📍 Location:
+Tamil Nadu, India
+</p>
+
+<div class="social-links">
+
+<a href="https://github.com/abishekshekar" target="_blank">
+GitHub
+</a>
+
+<a href="https://linkedin.com/in/abishekshekar" target="_blank">
+LinkedIn
+</a>
+
+<a href="https://instagram.com/abishekshekar" target="_blank">
+Instagram
+</a>
+
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<form
+onsubmit="return validateForm()"
+>
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+>
+
+<input
+type="email"
+id="email"
+placeholder="Your Email"
+>
+
+<textarea
+id="message"
+rows="5"
+placeholder="Your Message"
+></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Abishek Shekar
+</p>
+
+</footer>
+
+<script>
+
+function validateForm(){
+
+let name =
+document.getElementById("name").value;
+
+let email =
+document.getElementById("email").value;
+
+let message =
+document.getElementById("message").value;
+
+if(
+name === "" ||
+email === "" ||
+message === ""
+){
+
+alert(
+"Please fill all fields."
+);
+
+return false;
+
+}
+
+alert(
+"Message Sent Successfully!"
+);
+
+return true;
+
+}
+
+</script>
+<script>
+
+const themeBtn =
+document.getElementById("themeBtn");
+
+if(localStorage.getItem("theme")==="dark"){
+  document.body.classList.add("dark");
+}
+
+themeBtn.addEventListener("click",()=>{
+
+  document.body.classList.toggle("dark");
+
+  if(document.body.classList.contains("dark")){
+
+    localStorage.setItem(
+      "theme",
+      "dark"
+    );
+
+  }else{
+
+    localStorage.setItem(
+      "theme",
+      "light"
+    );
+
+  }
+
+});
+
+</script>
+</body>
+
+</html>
